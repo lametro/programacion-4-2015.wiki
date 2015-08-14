@@ -1,7 +1,6 @@
 # Programacion 4 Metro
 
+## FAQ
 
-```php
-$var = $obj->attr;
-$var->action();
-```
+VNC IP: 192.168.5.20
+Password: vnc12345
