@@ -17,3 +17,11 @@ Instalar desde NodeJS
 * npm -g install cordova
 * npm -g install plugman
 * npm -g install ionic
+
+### Editores Recomendados
+
+* SublimeText3: http://www.sublimetext.com/3
+* Atom: https://atom.io/
+* Brackets: http://brackets.io/
+* WebStorm: https://www.jetbrains.com/webstorm/
+
