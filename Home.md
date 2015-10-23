@@ -28,10 +28,10 @@ Instalar desde NodeJS
 ## Recursos
 
 Video:
-2Oct  https://www.youtube.com/watch?v=JRQ3297CxB8
-9Oct  https://www.youtube.com/watch?v=dotGTFO3xjw
-16Oct https://www.youtube.com/watch?v=l_QvUarZQ1k
+* 2Oct  https://www.youtube.com/watch?v=JRQ3297CxB8
+* 9Oct  https://www.youtube.com/watch?v=dotGTFO3xjw
+* 16Oct https://www.youtube.com/watch?v=l_QvUarZQ1k
 
 Repositorios:
-API: https://github.com/catrielmuller/api-prog4
-APP: https://github.com/catrielmuller/app-prog4
+* API: https://github.com/catrielmuller/api-prog4
+* APP: https://github.com/catrielmuller/app-prog4
