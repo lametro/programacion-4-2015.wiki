@@ -25,3 +25,13 @@ Instalar desde NodeJS
 * Brackets: http://brackets.io/
 * WebStorm: https://www.jetbrains.com/webstorm/
 
+## Recursos
+
+Video:
+2Oct  https://www.youtube.com/watch?v=JRQ3297CxB8
+9Oct  https://www.youtube.com/watch?v=dotGTFO3xjw
+16Oct https://www.youtube.com/watch?v=l_QvUarZQ1k
+
+Repositorios:
+API: https://github.com/catrielmuller/api-prog4
+APP: https://github.com/catrielmuller/app-prog4
