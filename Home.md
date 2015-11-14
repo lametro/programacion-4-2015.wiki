@@ -36,3 +36,6 @@ Video:
 Repositorios:
 * API: https://github.com/catrielmuller/api-prog4
 * APP: https://github.com/catrielmuller/app-prog4
+
+Gist:
+* Demo Auth Token AngularJS: https://gist.github.com/catrielmuller/db6973270c93e30efbb9
